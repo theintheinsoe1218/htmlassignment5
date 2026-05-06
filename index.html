@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+    <p>Please complete all required fields marked with an asterisk (*).</p>
+
+    <form>
+        <!-- Personal Information Section -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="studentid">Student ID: *</label>
+            <input type="text" id="studentid" name="studentid" required>
+            <br><br>
+
+            <label for="fullname">Full Name: *</label>
+            <input type="text" id="fullname" name="fullname" required>
+            <br><br>
+
+            <label for="dob">Date of Birth: *</label>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+
+            <label for="email">Email Address: *</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone">
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+            <br><br>
+
+        </fieldset>
+
+        <!-- Academic Information Section -->
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <label for="grade">Class/Grade: *</label>
+            <select id="grade" name="grade" required>
+                <option value="">-- Select Grade --</option>
+                <option value="grade9">Grade 9</option>
+                <option value="grade10">Grade 10</option>
+                <option value="grade11">Grade 11</option>
+                <option value="grade12">Grade 12</option>
+            </select>
+            <br><br>
+
+            <label for="school">School Name: *</label>
+            <input type="text" id="school" name="school" required>
+            <br><br>
+
+            <label>Hobbies/Interests:</label>
+            <input type="checkbox" id="sports" name="hobbies" value="sports">
+            <label for="sports">Sports</label>
+            <input type="checkbox" id="reading" name="hobbies" value="reading">
+            <label for="reading">Reading</label>
+            <input type="checkbox" id="coding" name="hobbies" value="coding">
+            <label for="coding">Coding</label>
+            <input type="checkbox" id="art" name="hobbies" value="art">
+            <label for="art">Art</label>
+            <input type="checkbox" id="music" name="hobbies" value="music">
+            <label for="music">Music</label>
+            <br><br>
+
+        </fieldset>
+
+        <!-- Contact Information Section -->
+        <fieldset>
+            <legend>Contact Information</legend>
+
+            <label for="address">Home Address:</label>
+            <textarea id="address" name="address" rows="4" cols="50" placeholder="Enter your full address..."></textarea>
+            <br><br>
+
+            <label for="parentname">Parent/Guardian Name:</label>
+            <input type="text" id="parentname" name="parentname">
+            <br><br>
+
+            <label for="parentphone">Parent/Guardian Phone:</label>
+            <input type="tel" id="parentphone" name="parentphone">
+            <br><br>
+
+        </fieldset>
+
+        <!-- Terms and Conditions -->
+        <fieldset>
+            <legend>Terms and Conditions</legend>
+
+            <input type="checkbox" id="agree" name="agree" value="yes" required>
+            <label for="agree">I agree to the terms and conditions *</label>
+            <br><br>
+            
+
+        </fieldset>
+        <br>
+        <button type="submit">Register Now</button>
+        <button type="reset">Clear Form</button>
+        <br>
+
+    </form>
+
+</body>
+</html>
